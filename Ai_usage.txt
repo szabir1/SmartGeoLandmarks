@@ -1,0 +1,13 @@
+AI USAGE
+========
+
+AI assistance was used as a development support tool for the SmartGeoLandmarks
+Android application.
+
+AI was used for:
+- Kotlin and Jetpack Compose code assistance.
+- Retrofit API integration.
+- WorkManager and asynchronous visit processing.
+- Offline/background work and retry logic.
+- Debugging Android, API, and UI issues.
+- Explaining programming concepts and implementation decisions.
